@@ -1,0 +1,80 @@
+/* =======================================================
+   1. DISEÑO BASE (Móvil < 768px)
+   Requisitos: Flexbox, Menú Vertical, 1 Columna
+   ======================================================= */
+
+/* Contenedor de productos con Flexbox */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Producto a ancho completo (1 columna) */
+.product {
+    width: 100%;
+    max-width: 350px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* IMÁGENES FLUIDAS (Corrección técnica para toda la web) */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Menú de navegación vertical en móvil */
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+/* Evitar scroll horizontal */
+body {
+    overflow-x: hidden;
+}
+
+/* =======================================================
+   2. TABLETS (768px - 1023px)
+   Requisitos: 2 Columnas, Menú Horizontal
+   ======================================================= */
+@media (min-width: 768px) {
+    .product {
+        width: calc(50% - 20px); /* Crea 2 columnas exactas */
+    }
+
+    nav ul {
+        flex-direction: row; /* El menú se estira horizontalmente */
+        gap: 20px;
+    }
+}
+
+/* =======================================================
+   3. DESKTOP (>= 1024px)
+   Requisitos: CSS GRID, 4 Columnas
+   ======================================================= */
+@media (min-width: 1024px) {
+    .product-grid {
+        display: grid; /* Cambio obligatorio a tecnología GRID */
+        grid-template-columns: repeat(4, 1fr); /* Crea 4 columnas iguales */
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .product {
+        width: auto; /* El Grid ahora decide el tamaño automáticamente */
+    }
+}

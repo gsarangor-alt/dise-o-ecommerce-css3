@@ -1,0 +1,209 @@
+/* -------------------------------------- */
+/* 1. RESET Y ESTILOS GENERALES */
+/* -------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Fuente básica para la actividad */
+}
+
+body {
+    background-color: #f4f4f4; /* Fondo claro para el cuerpo */
+    color: #333;
+}
+
+/* Contenedor central (ayuda a centrar el contenido) */
+.header-container, .footer-content, main > section {
+    width: 90%;
+    max-width: 1200px; /* Ancho máximo para el contenido */
+    margin: 0 auto;
+}
+
+/* Eliminar el estilo de las listas */
+ul {
+    list-style: none;
+}
+
+/* Estilo general para enlaces */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* -------------------------------------- */
+/* 2. ENCABEZADO (HEADER) y MENÚ */
+/* -------------------------------------- */
+header {
+    background-color: #1C3F5E; /* Color Azul Oscuro, similar al ejemplo de TechStore */
+    color: white;
+    padding: 10px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Espacia el logo y el menú */
+    align-items: center;
+}
+
+/* Estilo del Logo (Velox Tech) */
+.logo a {
+    display: flex;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+.logo img {
+    width: 200px;   /* Aumenta el tamaño del logo */
+    height: auto;   /* Mantiene la proporción */
+    margin-right: 10px;
+}
+
+
+
+/* Menú de Navegación (NAV) */
+nav ul {
+    display: flex;
+    gap: 25px; /* Espacio entre los elementos del menú */
+}
+
+nav a {
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+nav a:hover {
+    background-color: #3f6897; /* Un tono más claro al pasar el ratón */
+}
+
+
+/* -------------------------------------- */
+/* 3. CONTENIDO PRINCIPAL (MAIN) - HOME */
+/* -------------------------------------- */
+/* Banner */
+.hero-banner {
+    position: relative;
+    max-height: 400px; /* Altura máxima para el banner */
+    overflow: hidden;
+}
+
+.hero-banner img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* Overlay para el eslogan */
+.slogan-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.6); /* Fondo semi-transparente */
+    padding: 20px;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.slogan-overlay h2 {
+    font-size: 2em;
+}
+
+/* Sección de Introducción */
+.introduction {
+    text-align: center;
+    padding: 40px 0;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.introduction h3 {
+    margin-bottom: 15px;
+    color: #1C3F5E;
+}
+.introduction p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #f39c12; /* Color de acción (Naranja/Amarillo) */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+/* -------------------------------------- */
+/* 4. PIE DE PÁGINA (FOOTER) */
+/* -------------------------------------- */
+footer {
+    background-color: #1C3F5E; /* Mismo color que el header */
+    color: white;
+    padding: 30px 0 10px 0;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-content h4 {
+    margin-bottom: 10px;
+    color: #f39c12; /* Color de énfasis */
+}
+
+.footer-content p, .footer-content li, .footer-content a {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    color: white; /* Asegura que los enlaces del footer sean blancos */
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 10px;
+    font-size: 0.8em;
+}
+
+/* Estilos para las cabeceras internas de otras páginas (Products, About, Contact) */
+.page-header {
+    background-color: #3f6897;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.page-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+/* Estilo básico para el listado de productos */
+.product-listing {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
